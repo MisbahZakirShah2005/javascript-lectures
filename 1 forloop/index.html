@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Array Methods with document.write</title>
+</head>
+<body>
+
+<script>
+  // Example array
+  const numbers = [1, 2, 3, 4, 5];
+
+  // Example of using array methods
+  document.write("<h2>Original Array:</h2>");
+  document.write("<p>" + numbers.join(", ") + "</p>");
+
+  document.write("<h2>Doubled Values:</h2>");
+  const doubled = numbers.map(num => num * 2);
+  document.write("<p>" + doubled.join(", ") + "</p>");
+
+  document.write("<h2>Sum of Values:</h2>");
+  const sum = numbers.reduce((acc, curr) => acc + curr, 0);
+  document.write("<p>" + sum + "</p>");
+
+  document.write("<h2>Filtered Values (greater than 2):</h2>");
+  const filtered = numbers.filter(num => num > 2);
+  document.write("<p>" + filtered.join(", ") + "</p>");
+
+  document.write("<h2>Is Every Value Less Than 10?</h2>");
+  const isEveryLessThan10 = numbers.every(num => num < 10);
+  document.write("<p>" + isEveryLessThan10 + "</p>");
+
+  document.write("<h2>Is Some Value Less Than 2?</h2>");
+  const isSomeLessThan2 = numbers.some(num => num < 2);
+  document.write("<p>" + isSomeLessThan2 + "</p>");
+
+  document.write("<h2>Index of Value 3:</h2>");
+  const indexOfThree = numbers.indexOf(3);
+  document.write("<p>" + indexOfThree + "</p>");
+
+  document.write("<h2>Sorted Array:</h2>");
+  const sorted = numbers.slice().sort((a, b) => a - b);
+  document.write("<p>" + sorted.join(", ") + "</p>");
+</script>
+
+</body>
+</html>

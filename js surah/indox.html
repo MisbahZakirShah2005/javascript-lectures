@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  
+    <script>
+
+
+        var surahName = [
+    " AL FATIHA ", "AL BAQARAH	", "AL E IMRAN	", "AL NISA ", "AL MAIDHA", "AL ANAAM",
+    "AL ARAAF ", "AL ANFAAL", "TAWBAH", "YOUNUS", "HOOD", "YUSUF",
+    "AL RAAD ", "AL IBRAHIM", "AL HIJR", "NIHAL ", "ISRAR", "AL KAHAF",
+    "AL MARYAM ", "TUAHA", "AL ANBIYA", "AL HAJJ", "AL MUMINUN", "AL NUR ",
+    "AL FURQAN", "AS SHUARAH	", "AL NAMAL	", "AL QASAS	", "AL ANKABUT	", "AL RUM	",
+    "LUQMAN	", "AS SAJADAH	", "AL AHZAB", "AL SABA", "AL FATIR", "YASEEN",
+    "AS SAFFAT", "SUAD", "AZ ZAMAR", "AZ MUMIN", "HA MEEM SAJADAH	", "ASH SHUARA", 
+    "Al-Aukhruf", "Al-Dukhan", "Al-Jathiyah", "Al-Ahqaf", "Muhammad", "AL FATAH", 
+    "Al-Hujura", "Qaf", "Al-Dhariyat", "AL TUR", "AL NAJAM", "AL QAMAR",
+    "Ar REHMAAN", "AL WAQIYAH", "AL HADID", "AL MUJAHIDEN", "AL HASHR", "MUMTAHNA","AS SAAF",	
+	"AL JUMAH","AL MUNAFIQUON","AL TAGHABUN","AL TALAQ","Al-Tahrim",		
+	"AL MULK","Al-Qalam","Al-Haqqah","Al-Maarij","NOAH",	        
+	"Al-Jinn","Al-Muzammil","Al-Mudashir","Al-Qiyamah","Al-Dahr",	
+	"Al-Mursalat","Al-Naba","Al-Naziat","Abasa","Al-Takwir",		
+	"Al-Infitar","Al-Mutaffafin","Al-Inshiqaq","Al-Bhruj","Al-Tariq",	
+	"Al-A la","Al-Ghashiya","Al-Fajr","Al-Balad","Ash-Shams",	
+	"Al-Lail","Al-Duha","Al-Inshira","Al-T in","Al-Alaq",	
+	"Al-Qadr", "Al-Beyinnah","Al-Zilzal","Al-Aadiyat",
+    "Al-Qariah",	"Al-Takatur","Al-Asr"	 
+    ,"Al-Humazah","Al-Fil",   "Al-Qureysh","Alma un"	,  
+    "Al-Kauthar","Al-Kafirun","Al-Nasr",	
+    "Al-Lahab","Al-Ikhlas","Al-Falaq","Al-Nas"	
+ 
+ 
+        ];
+        var meanings = [
+            
+        	
+	    "THE OPENING","THE COW","THE FAMILY OF IMRAN" 		
+    	,"THE WOMEN","THE TABLE SPREAD WITH FOODS"	 	
+    	,"THE CATTLE","The wall with Elevations"	,"THE SPOILS OF WATER"		
+    	,"THE REPENTANCE","THE PROPHET (JONAH)","THE PROPHET HOOD","THE PROPHET (JOSEPH)"		
+		,"THE THUNDER","PROPHET IBRAHIM"		
+     	,"THE ROCKY TRACK","THE BEE","THE JOURNEY BY NIGHT"		
+	    ,"THE CAVE","MOTER OF ESA A.S"		
+		,"ONE OF THE NAME OF PROPHET MUHAMMAD(P.B.U.H)","THE PROPHETS"		
+		,"THE PILGIRAMGE","THE BELIEVERS","THE LIGHT"		
+    	,"The Criterion","THE POETS","ANTS"		
+		,"THE NARRATIONS","THE SPIDER","THE ROMANS","LUQMAN (the wise man)"	
+		,"The Prostration","THE CONFEDERATES","SHEBA (THE QUEEN)","THE ORIGINATOR OF CREATION"		
+		,"ONE OF THE NAME OF PROPHET MUHAMMAD","THOSE RANGED IN RANKS"		
+		,"ARABIC ALPHABET"	,"THE GROUPS","THE BELIEVER","IN DETAIL","THE CONSULATIONS"	,"The Gold Adornment","THE SMOKE"		
+		,"THE KNEELING"	,"The Curved-Sand Hills"		,"THE PROPHET MUHAMMAD"		,"THE VICTORY"	,"The Dwellings"		,"ARABIC ALPHABET","The wind that Scatters"		
+	    ,"The Name of Mountain","THE STAR","THE MOON","THE MOST GRACIOUS"		
+	    ,"THE EVENT","IRON","ThE Disputation","THE GATHERING"		
+	    ,"The Woman to be Examined"	,"The Row or The Rank"
+     ,"FRIDAY","The Hypocrites","Mutual Loss or Gain","The Divorce"
+     ,"The Prohibition","Dominion","The Pen","The Inevitable",
+     "The Way of Ascent","The Prophet Noah","GINNE","The One wrapped in Garment",
+     "The One Enveloped","The Resurrection","The Resurrection","The Man","Those Sent Forth",
+     "The Great News","Those Who Pull Out","The Frowned","Wound Round and Lost its Light",
+     "The Cleaving","Those Who Deal in Fraud","The Splitting Asunder","THE BIG STAR",
+    "The Night-Comer","THE MOST HIGH","The Overwhelming","THE BREAK OF THE DAY/THE DOWN"
+     ,"THE CITY","THE SUN","THE NIGHT","The Forenoon after Sunrise","The Opening Forth",
+     "THE FIG","THE CLOT","The Night of Decree","The Clear Evidence","THE EARTHQUAKE","THOSE WHO RUN",
+     "The Striking Hour","The Pilling up of Emulous Desire","THE TIME","The Slanderer",
+    "THE ELEPHANTE","A Famous Arab Tribe","THE SMALL KINDNESS","A River in Paradise",
+    "THE DISBELIEVER","THE HELP","The Palm Rope","THE PURITY","The Day Break","THE PEOPLE"
+
+
+
+    ];
+        var verse = [
+            "7", "286", " 200", "176", "120",
+            "165","206","75","129","109","123","111","43","52","99","128",
+            "111","110","98","135","112","78","118","64","77"
+             ,"227","93","88","69","60","34","30"
+             ,"73","54","45","83","182","88",
+             "75","85","54","53","89","59","37",
+             "35","38","29","18","45","60","49",
+             "62","55","78","96","29","22","24","13",
+             "14","11","18","12","12","30","52","52","44","28",
+             "28","20","56","40","40","50","40","46","1",
+             "29","19","36","25","22","17","19","26","30","20",
+             "15","21","11","18","8",	"19","5",	"8",	"8",	
+             "11","11","8",	"3",	"9",	"5",	"4",	"7",	
+             "3","6","5","3","5","3","7","6"
+            ];
+        
+        
+        
+        
+
+    </script>
+
+
+
+
+
+    <table border="6" style="color: teal; " bac>
+        <thead>
+            
+
+                <th>SNO</th>
+                <th>SURAH NAME </th>
+                <th>MEANINGS</th>
+                <th>VERSES</th>
+                
+                
+
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <script>
+                counter = 1;
+                for (const items in surahName) {
+
+
+
+                    document.write("<tr> <td> " + counter++ + "</td>")
+                    document.write("<td> " + surahName[items] + "</td>")
+                    document.write("<td> " + meanings[items] + "</td>")
+                    document.write("<td> " + verse[items] + "</td></tr>")
+                  
+                }
+
+            </script>
+        </tbody>
+
+
+    </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

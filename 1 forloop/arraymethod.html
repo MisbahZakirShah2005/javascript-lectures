@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Array Methods</title>
+</head>
+<body>
+    <text-align><center><h1>Array Methods</h1></center></text-align>
+  
+<script>
+
+     var fruitsName = ["banana","Apple","Orange",
+     "Dates"]
+       
+     document.write("Defult Array" + fruitsName + "<br>")
+
+    //   push
+    document.write("<h2>Before Push:</h2>" + fruitsName + "<br>")
+    fruitsName.push("grapes")
+    document.write("<h2>After Push:</h2>" + fruitsName + "<br>")
+
+    // unshift
+    document.write("<h2>Before Unshift:</h2>" + fruitsName + "<br>")
+    fruitsName.unshift("Pineapple")
+    document.write("<h2>after Unshift:</h2>")
+    document.write("<p>" + fruitsName + "</p>")
+
+//  add by indox
+document.write("<h2>Before Add index:</h2>" + fruitsName + "<br>")
+fruitsName[3] = "Lichi"
+document.write("<h2>after Add index:</h2>")
+document.write("<p>" + fruitsName + "</p>")
+
+// pop
+document.write("<h2>Before Pop:</h2>" + fruitsName + "<br>")
+fruitsName.pop()
+document.write("<h2>after Pop:</h2>")
+document.write("<p>" + fruitsName + "</p>")
+
+// shift
+document.write("<h2>Before Shift:</h2>" + fruitsName + "<br>")
+fruitsName.shift()
+document.write("<h2>after Shift:</h2>")
+document.write("<p>" + fruitsName + "</p>")
+// count
+
+document.write("<h2>Count of Array list</h2>" +fruitsName.length+ "<br>")
+
+
+
+// index of
+document.write("<h2>Check index of:</h2>" + fruitsName.indexOf("Apple") + "<br>")
+
+// sort
+document.write("<h2>Sort list:</h2>" +fruitsName.sort()+ "<br>")
+// slice
+myfruits = fruitsName.slice(3)
+document.write("<h2>Slice array</h2>" + myfruits + "<br>")
+
+
+newfruits = ["Lemon", "Blue berry", "Black berry", "Chere"]
+
+
+finalfruits= myfruits.concat(newfruits);
+
+
+// splice
+
+
+document.write("<h2>Before Splice array:</h2>"+myfruits+"<br>")
+document.write("<h2>After Splice arrey:</h2>"+finalfruits+"<br>")
+
+
+document.write("<h2>Fruits List:</h2>"+fruitsName+"<br>")
+document.write("<h2> My splice list </h2>=>" + fruitsName.splice(3, 4) + "<br>")
+document.write("<h2> My updated list after splice</h2> =>" + fruitsName + "<br>")
+
+</script>
+
+</body>
+</html>
+

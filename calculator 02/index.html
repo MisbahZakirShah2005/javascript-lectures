@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Age Calculator</title>
+</head>
+<body>
+
+<h2>Age Calculator</h2>
+
+<label for="birthdate">Enter your birthdate:</label> 
+<!-- <input type="date" id="birthdate" name="birthdate"> -->
+<button onclick="calculateAge()">Calculate Age</button>
+
+<p id="age">Your age will appear here.</p>
+
+<script>
+
+// var calculateAge = prompt ("Enter your age ");
+
+function calculateAge() {
+    const birthdate = new Date(document.getElementById('birthdate').value);
+    const currentDate = new Date();
+    if (!birthdate.getTime()) { // Check if the date is valid
+        document.getElementById('age').innerHTML = "Please enter a valid birthdate.";
+        return;
+    }
+    
+    const diffInMilliseconds = currentDate - birthdate;
+    const diffInSeconds = diffInMilliseconds / 1000;
+    const diffInMinutes = diffInSeconds / 60;
+    const diffInHours = diffInMinutes / 60;
+    const diffInDays = diffInHours / 24;
+    const diffInWeeks = diffInDays / 7;
+    const diffInYears = diffInDays / 365.25; // Considering leap year
+    const months = (diffInYears - Math.floor(diffInYears)) * 12;
+
+    document.getElementById('age').innerHTML = `
+        You are ${Math.floor(diffInYears)} years and ${Math.floor(months)} months old. <br>
+        Days: ${Math.floor(diffInDays)}, Weeks: ${Math.floor(diffInWeeks)}, <br>
+        Hours: ${Math.floor(diffInHours)}, Minutes: ${Math.floor(diffInMinutes)}, <br>
+        Seconds: ${Math.floor(diffInSeconds)}.
+    `;
+}
+</script>
+
+</body>
+</html>

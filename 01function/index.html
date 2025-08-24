@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    function Marksheet(name, rollNumber) {
+        document.write("<h1>Mark Sheet</h1>");
+        document.write("<p>Name: " + name + "</p>");
+        document.write("<p>Roll Number: " + rollNumber + "</p>");
+    
+        var totalMarks = 0;
+        var numberOfSubjects = subjectMarks.length;
+    
+        for (var i = 0; i < numberOfSubjects; i++) {
+            document.write("<li>" + subjectMarks[i].subject + ": " + subjectMarks[i].marks + "</li>");
+            totalMarks += subjectMarks[i].marks;
+        }
+        }
+    
+    var subjectMarks = [
+        { subject: "English", marks: 50 },
+        { subject: "Science", marks: 44 },
+        { subject: "Islamiat", marks: 91 },
+        { subject: "Phsycology", marks: 78 }
+    ];
+    
+    Marksheet("MISBAH", "12" );
+    
+
+</script> 
+
+</body>
+</html>
